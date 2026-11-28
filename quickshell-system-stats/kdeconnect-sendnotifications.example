@@ -1,0 +1,9 @@
+# Copy this to:
+#   ~/.config/kdeconnect/<device-id>/kdeconnect_sendnotifications/config
+#
+# The sendnotifications plugin must also be enabled in KDE Connect.
+# generalPersistent=true makes the plugin drop Notify calls with timeout > 0,
+# so SystemStatsNotifier intentionally uses expire_timeout=-1.
+
+[General]
+generalPersistent=true

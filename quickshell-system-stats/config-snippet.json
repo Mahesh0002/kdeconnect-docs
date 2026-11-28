@@ -1,0 +1,13 @@
+{
+    "systemStatsNotifier": {
+        "cooldownMinutes": 5,
+        "cpuJump": 0.2,
+        "cpuThreshold": 0.8,
+        "enabled": true,
+        "gpuThreshold": 0.9,
+        "intervalSeconds": 60,
+        "memoryThreshold": 0.65,
+        "spikeAlerts": true,
+        "temperatureThreshold": 85
+    }
+}

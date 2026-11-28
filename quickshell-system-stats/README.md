@@ -2,6 +2,8 @@
 
 This folder is a **reference copy** of every file changed for the “System Stats to Phone” feature. Edit them here if you want, then copy them back to the live Quickshell config and reload the shell.
 
+For setting this up on another machine that already has Quickshell and the `ii` config, see [PORTABLE-SETUP.md](PORTABLE-SETUP.md). The installer there checks dependencies, backs up before writing, copies the files, and patches `config.json`.
+
 ## Active config
 
 Your running shell is:

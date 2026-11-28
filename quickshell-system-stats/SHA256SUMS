@@ -1,0 +1,5 @@
+1627bef6c5e56dfdac9ff6af50962fbdb64e57532a08c3890339df9772344489  active-config-ii/modules/common/Config.qml
+075869a1d7a9700c1a6a7e0685645a971a7740cc70177530e9e71214be51140f  active-config-ii/modules/settings/ServicesConfig.qml
+1d90b77408a462d43bc6bb1d0e97677c1976abe79d19bfb47efdf2e99aefb493  active-config-ii/scripts/system-stats-payload.sh
+74c06a4d82ffb5d8f705baff64cb02d6b039cde5e980827cef438b182a09128a  active-config-ii/services/SystemStatsNotifier.qml
+5c7076d2f7e9928fd931397593aa915ebf2fbc00e1cf5b366ca2d0dc009e9286  active-config-ii/shell.qml
